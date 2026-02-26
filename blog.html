@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal | Élan Boutique</title>
+    <meta name="description" content="Explore the Élan Boutique Journal for style inspiration, behind-the-scenes stories, and expert fashion advice.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-elan">Élan</span>
+                <span class="logo-boutique">BOUTIQUE</span>
+                <span class="logo-underline"></span>
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="blog.html" class="nav-link active">Journal</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-icons">
+                <a href="shop.html" class="icon-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+                </a>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    <span class="cart-count wishlist-count" style="display: none;">0</span>
+                </a>
+                <a href="checkout.html" class="icon-btn" aria-label="Cart">
+                    <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count" style="display: none;">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <!-- Blog Header -->
+        <section class="shop-header">
+            <div class="section-container">
+                <h1 class="shop-title">The Journal</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Journal</span>
+                </nav>
+            </div>
+        </section>
+        
+        <!-- Blog Grid -->
+        <section class="section">
+            <div class="section-container">
+                <div class="blog-grid">
+                    <!-- Blog Post 1 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/blog-1.jpg" alt="Style Tips">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Style Guide</span>
+                                <span>January 20, 2026</span>
+                            </div>
+                            <h3 class="blog-title">The Art of Building a Capsule Wardrobe</h3>
+                            <p class="blog-excerpt">Discover how to curate a timeless collection of versatile pieces that work together seamlessly, making getting dressed effortless and elegant every day.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 2 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/blog-2.jpg" alt="Behind the Scenes">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Behind the Scenes</span>
+                                <span>January 15, 2026</span>
+                            </div>
+                            <h3 class="blog-title">A Day in Our Paris Atelier</h3>
+                            <p class="blog-excerpt">Step inside our atelier and meet the skilled artisans who bring our designs to life. From the first sketch to the final stitch, witness the craftsmanship behind every piece.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 3 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/blog-3.jpg" alt="Fabric Guide">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Fabric Guide</span>
+                                <span>January 10, 2026</span>
+                            </div>
+                            <h3 class="blog-title">Understanding Luxury Fabrics: A Complete Guide</h3>
+                            <p class="blog-excerpt">From silk to cashmere, learn about the world's most luxurious fabrics, how to care for them, and why investing in quality materials makes all the difference.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 4 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/lookbook-1.jpg" alt="Spring Trends">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Trends</span>
+                                <span>January 5, 2026</span>
+                            </div>
+                            <h3 class="blog-title">Spring 2026: Timeless Trends to Embrace</h3>
+                            <p class="blog-excerpt">This season's trends focus on classic silhouettes with modern twists. Discover the key pieces that will elevate your spring wardrobe.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 5 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/lookbook-2.jpg" alt="Workwear">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Style Guide</span>
+                                <span>December 28, 2025</span>
+                            </div>
+                            <h3 class="blog-title">Power Dressing: Office Elegance Redefined</h3>
+                            <p class="blog-excerpt">Master the art of sophisticated workwear with our guide to building a professional wardrobe that commands respect and exudes confidence.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 6 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/lookbook-3.jpg" alt="Sustainability">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Sustainability</span>
+                                <span>December 20, 2025</span>
+                            </div>
+                            <h3 class="blog-title">Our Commitment to Sustainable Fashion</h3>
+                            <p class="blog-excerpt">Learn about our journey toward a more sustainable future, from ethical sourcing to eco-friendly packaging and everything in between.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 7 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/category-evening.jpg" alt="Evening Wear">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Occasion</span>
+                                <span>December 15, 2025</span>
+                            </div>
+                            <h3 class="blog-title">The Perfect Evening: A Guide to Gala Dressing</h3>
+                            <p class="blog-excerpt">From black-tie events to intimate dinners, discover how to choose the perfect evening wear for any occasion.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 8 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/category-accessories.jpg" alt="Accessories">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Accessories</span>
+                                <span>December 10, 2025</span>
+                            </div>
+                            <h3 class="blog-title">The Finishing Touch: How to Accessorize</h3>
+                            <p class="blog-excerpt">Accessories can transform any outfit. Learn the art of choosing the perfect pieces to complement your look.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 9 -->
+                    <article class="blog-card animate-on-scroll">
+                        <div class="blog-image">
+                            <img src="images/about-atelier.jpg" alt="Craftsmanship">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span>Craftsmanship</span>
+                                <span>December 5, 2025</span>
+                            </div>
+                            <h3 class="blog-title">The Makers: Celebrating Artisan Craftsmanship</h3>
+                            <p class="blog-excerpt">Meet the talented artisans who create our pieces and learn about the traditional techniques they use to ensure exceptional quality.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Pagination -->
+                <div class="text-center mt-3">
+                    <a href="#" class="btn btn-secondary">Load More Articles</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="newsletter-container">
+                <h2 class="newsletter-title">Stay Inspired</h2>
+                <p class="newsletter-text">Subscribe to our journal for the latest style tips, behind-the-scenes stories, and exclusive offers.</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-elan">Élan</span>
+                        <span class="logo-boutique">BOUTIQUE</span>
+                        <span class="logo-underline"></span>
+                    </a>
+                    <p class="footer-text">Curating timeless elegance since 2015. We believe in quality over quantity, sustainability over fast fashion, and enduring style over fleeting trends.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="8" x2="12" y2="21"></line><path d="M5 12H2a10 10 0 0 0 20 0h-3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="blog.html">Journal</a></li>
+                        <li><a href="custom-order.html">Custom Orders</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">Visit Us</h4>
+                    <p>123 Rue de la Mode</p>
+                    <p>Paris, France 75001</p>
+                    <p>+33 1 23 45 67 89</p>
+                    <p>bonjour@elanboutique.com</p>
+                    <p style="margin-top: 1rem;">Mon - Sat: 10am - 7pm</p>
+                    <p>Sunday: 12pm - 6pm</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Élan Boutique. All rights reserved.</p>
+                <div class="footer-links" style="display: flex; gap: 2rem;">
+                    <a href="#" style="font-size: 0.8rem;">Privacy Policy</a>
+                    <a href="#" style="font-size: 0.8rem;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

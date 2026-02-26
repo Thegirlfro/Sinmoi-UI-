@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Élan Boutique</title>
+    <meta name="description" content="Discover the story behind Élan Boutique. Our commitment to timeless elegance, sustainable fashion, and exceptional craftsmanship.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-elan">Élan</span>
+                <span class="logo-boutique">BOUTIQUE</span>
+                <span class="logo-underline"></span>
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="blog.html" class="nav-link">Journal</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-icons">
+                <a href="shop.html" class="icon-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+                </a>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    <span class="cart-count wishlist-count" style="display: none;">0</span>
+                </a>
+                <a href="checkout.html" class="icon-btn" aria-label="Cart">
+                    <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count" style="display: none;">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <!-- About Hero -->
+        <section class="about-hero">
+            <div class="section-container">
+                <p class="section-subtitle">Our Story</p>
+                <h1 class="section-title">The Art of Timeless Elegance</h1>
+            </div>
+        </section>
+        
+        <!-- Our Story -->
+        <section class="section">
+            <div class="about-story">
+                <div class="about-image">
+                    <img src="images/about-atelier.jpg" alt="Our Atelier">
+                </div>
+                <div class="about-content">
+                    <h2>A Legacy of Craftsmanship</h2>
+                    <p>Founded in 2015 in the heart of Paris, Élan Boutique was born from a simple yet powerful vision: to create fashion that transcends trends and celebrates enduring style. Our founder, Marie-Claire Dubois, believed that true elegance lies in the details—the drape of silk, the precision of a seam, the quality of materials that only improve with time.</p>
+                    <p>What began as a small atelier has grown into a beloved destination for discerning women who seek pieces that tell a story. Each garment in our collection is thoughtfully designed, meticulously crafted, and made to be cherished for years to come.</p>
+                    <p>We partner with skilled artisans across Europe, from the silk weavers of Como to the leather craftsmen of Florence, ensuring that every piece meets our exacting standards of quality and beauty.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Founder Section -->
+        <section class="section" style="background: var(--color-cream);">
+            <div class="about-story" style="direction: rtl;">
+                <div class="about-image" style="direction: ltr;">
+                    <img src="images/about-founder.jpg" alt="Marie-Claire Dubois">
+                </div>
+                <div class="about-content" style="direction: ltr;">
+                    <p class="section-subtitle" style="text-align: left;">Meet the Founder</p>
+                    <h2>Marie-Claire Dubois</h2>
+                    <p>"Fashion should not be disposable. It should be an investment in yourself, a reflection of your values, and a celebration of craftsmanship that has been passed down through generations."</p>
+                    <p>With over two decades of experience in haute couture, Marie-Claire brings her passion for timeless design and sustainable practices to every aspect of Élan Boutique. Her vision continues to guide our commitment to creating fashion that honors both the wearer and the maker.</p>
+                    <a href="contact.html" class="btn btn-secondary mt-2">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Our Values -->
+        <section class="section">
+            <div class="section-container">
+                <h2 class="section-title">Our Values</h2>
+                <p class="section-subtitle">What We Stand For</p>
+                
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3 class="value-title">Quality First</h3>
+                        <p class="value-text">We use only the finest materials—Italian silk, French lace, and premium leather—sourced from trusted suppliers who share our commitment to excellence.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-9 9m9-9a9 9 0 0 0-9-9m9 9H3m9 9a9 9 0 0 1-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 0 1 9-9"></path></svg>
+                        </div>
+                        <h3 class="value-title">Sustainable Fashion</h3>
+                        <p class="value-text">We believe in slow fashion—creating pieces that last, partnering with ethical manufacturers, and minimizing our environmental footprint at every step.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                        <h3 class="value-title">Timeless Design</h3>
+                        <p class="value-text">Our pieces are designed to transcend seasons and trends. Classic silhouettes, elegant details, and a neutral palette ensure your wardrobe remains relevant for years.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Stats Section -->
+        <section class="promotion">
+            <div class="promotion-container" style="text-align: center;">
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; width: 100%;">
+                    <div>
+                        <p style="font-family: var(--font-heading); font-size: 3rem; color: var(--color-gold);">10+</p>
+                        <p style="color: var(--color-white); opacity: 0.8;">Years of Excellence</p>
+                    </div>
+                    <div>
+                        <p style="font-family: var(--font-heading); font-size: 3rem; color: var(--color-gold);">50K+</p>
+                        <p style="color: var(--color-white); opacity: 0.8;">Happy Clients</p>
+                    </div>
+                    <div>
+                        <p style="font-family: var(--font-heading); font-size: 3rem; color: var(--color-gold);">200+</p>
+                        <p style="color: var(--color-white); opacity: 0.8;">Unique Designs</p>
+                    </div>
+                    <div>
+                        <p style="font-family: var(--font-heading); font-size: 3rem; color: var(--color-gold);">15</p>
+                        <p style="color: var(--color-white); opacity: 0.8;">Artisan Partners</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="newsletter">
+            <div class="newsletter-container">
+                <h2 class="newsletter-title">Experience Élan</h2>
+                <p class="newsletter-text">We invite you to visit our boutique in Paris or explore our collection online. Discover the difference that quality, craftsmanship, and timeless design can make in your wardrobe.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="shop.html" class="btn btn-primary">Shop Collection</a>
+                    <a href="contact.html" class="btn btn-secondary">Visit Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-elan">Élan</span>
+                        <span class="logo-boutique">BOUTIQUE</span>
+                        <span class="logo-underline"></span>
+                    </a>
+                    <p class="footer-text">Curating timeless elegance since 2015. We believe in quality over quantity, sustainability over fast fashion, and enduring style over fleeting trends.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="8" x2="12" y2="21"></line><path d="M5 12H2a10 10 0 0 0 20 0h-3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="blog.html">Journal</a></li>
+                        <li><a href="custom-order.html">Custom Orders</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">Visit Us</h4>
+                    <p>123 Rue de la Mode</p>
+                    <p>Paris, France 75001</p>
+                    <p>+33 1 23 45 67 89</p>
+                    <p>bonjour@elanboutique.com</p>
+                    <p style="margin-top: 1rem;">Mon - Sat: 10am - 7pm</p>
+                    <p>Sunday: 12pm - 6pm</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Élan Boutique. All rights reserved.</p>
+                <div class="footer-links" style="display: flex; gap: 2rem;">
+                    <a href="#" style="font-size: 0.8rem;">Privacy Policy</a>
+                    <a href="#" style="font-size: 0.8rem;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
